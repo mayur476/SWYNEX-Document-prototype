@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,VALID RECORD - Not Above Threshold,VALID RECORD - Not Above Threshold,PASS,validation-test-output.png
+T02,Missing or empty input,INVALID RECORD - Missing Data,INVALID RECORD - Missing Data,PASS,validation-test-output.png
+T03,Constraint violation,INVALID RECORD - Invalid Sensor,INVALID RECORD - Invalid Sensor,PASS,validation-test-output.png

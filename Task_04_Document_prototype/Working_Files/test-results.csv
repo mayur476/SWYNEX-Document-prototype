@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,VALID RECORD - Not Above Threshold,VALID RECORD - Not Above Threshold,PASS,Console output
+T02,Missing or empty input,INVALID RECORD - Missing Data,INVALID RECORD - Missing Data,PASS,Console output
+T03,Out-of-range value,VALID RECORD - Above Threshold,VALID RECORD - Above Threshold,PASS,Console output
